@@ -332,6 +332,7 @@ body{background:#fff;color:#17232d}
 .pq-steps p{font-size:13px;margin:0}
 .pq-small{font-size:12px!important;color:#9fabb2!important;margin-top:14px}
 .reviews-cta{background:var(--cream);padding:70px 20px;text-align:center}
+.rv-cards{display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:900px;margin:26px auto 40px}.rv-card{margin:0;background:#fff;border-top:3px solid var(--gold);box-shadow:0 15px 35px rgba(18,30,39,.08);padding:26px 24px;text-align:left}.rv-stars{color:var(--gold);letter-spacing:.15em;font-size:18px}.rv-card blockquote{margin:12px 0 14px;font-size:16px;line-height:1.6;color:var(--deep)}.rv-card figcaption{font-size:12px;font-weight:700;color:#4f5b63;letter-spacing:.04em}.rv-ask{font-family:"Playfair Display","Playfair Fallback",Georgia,serif;font-size:24px;color:var(--deep);margin:0 0 8px}@media(max-width:700px){.rv-cards{grid-template-columns:1fr}}
 .reviews-cta h2{font-family:"Playfair Display","Playfair Fallback",Georgia,serif;font-size:clamp(28px,4vw,40px);color:var(--deep);margin:10px 0 12px}
 .reviews-cta p{color:#4f5b63;max-width:560px;margin:0 auto 22px;line-height:1.7;font-size:14px}
 @media(max-width:860px){.photo-quote .pq-inner{grid-template-columns:1fr}.pq-steps{grid-template-columns:1fr}}
@@ -746,7 +747,12 @@ main .eyebrow,.eyebrow.gold,.compare-card figcaption span,.cards .num,.service-d
   </div>
 </section>
 <section class="reviews-cta" id="reviews" aria-labelledby="rv-title">
-  <p class="eyebrow gold">REVIEWS</p><h2 id="rv-title">Worked with us?</h2>
+  <p class="eyebrow gold">REVIEWS</p><h2 id="rv-title">What customers say.</h2>
+  <div class="rv-cards">
+    <figure class="rv-card"><div class="rv-stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>&ldquo;They paid attention to the details and made sure everything was smooth, clean, and professionally done.&rdquo;</blockquote><figcaption>Allison H. · Drywall · Google review</figcaption></figure>
+    <figure class="rv-card"><div class="rv-stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>&ldquo;Great attention to detail... made sure all surfaces were equally coated and no paint splatters.&rdquo;</blockquote><figcaption>Joanna P. · Exterior painting · Google review</figcaption></figure>
+  </div>
+  <h3 class="rv-ask">Worked with us?</h3>
   <p>Your review helps other homeowners find us. It takes about a minute.</p>
   <a class="btn" href="https://g.page/r/CTiqOiOW5oEEECE/review" target="_blank" rel="noopener">Leave a Google Review</a>
 </section>
