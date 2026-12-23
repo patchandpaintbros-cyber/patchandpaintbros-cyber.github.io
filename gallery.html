@@ -2,37 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-7DB3VY1MFB"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-7DB3VY1MFB');
-  </script>
-
-  <!-- Meta Pixel Code -->
-  <script>
-    !function(f,b,e,v,n,t,s)
-    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-    n.queue=[];t=b.createElement(e);t.async=!0;
-    t.src=v;s=b.getElementsByTagName(e)[0];
-    s.parentNode.insertBefore(t,s)}(window, document,'script',
-    'https://connect.facebook.net/en_US/fbevents.js');
-    fbq('init', '1151958710691620');
-    fbq('track', 'PageView');
-    // Count call/text taps as Contact
-    document.addEventListener('click', function (e) {
-      var link = e.target.closest && e.target.closest('a[href^="tel:"], a[href^="sms:"]');
-      if (link) { fbq('track', 'Contact'); if (window.gtag) gtag('event', link.href.indexOf('sms:') === 0 ? 'text_tap' : 'call_tap'); }
-    });
-  </script>
-  <noscript><img height="1" width="1" alt="" style="display:none"
-  src="https://www.facebook.com/tr?id=1151958710691620&ev=PageView&noscript=1"
-  /></noscript>
-  <!-- End Meta Pixel Code -->
+  <script src="/assets/consent.js?v=1" defer></script>
 
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Drywall & Painting Projects in Omaha | Patch and Paint Bros</title>
@@ -302,7 +272,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 }
 .btn:focus-visible{outline-color:#fff;outline-offset:3px}
 .socials a:focus-visible{outline-color:#fff}
-.legal-links{display:flex;gap:12px;justify-content:center;margin-top:24px;padding-top:24px;border-top:1px solid rgba(255,255,255,.1);font-size:12px}
+.legal-links{flex-wrap:wrap;display:flex;gap:12px;justify-content:center;margin-top:24px;padding-top:24px;border-top:1px solid rgba(255,255,255,.1);font-size:12px}
 .legal-links a{color:#9FAAB2;text-decoration:none}
 .legal-links a:hover{color:var(--gold-light)}
 
@@ -653,10 +623,10 @@ main .eyebrow,.eyebrow.gold,.compare-card figcaption span,.cards .num,.service-d
 <footer class="site-footer">
   <div class="wrap footer-grid">
     <div><img class="footer-logo" loading="lazy" src="assets/patch-paint-bros-header-logo.webp" srcset="assets/patch-paint-bros-header-logo-320.webp 320w, assets/patch-paint-bros-header-logo.webp 578w" sizes="230px" alt="Patch and Paint Bros"><p>Professional drywall finishing and interior & exterior painting throughout the Omaha metro.</p></div>
-    <div><strong>CONTACT</strong><p><a href="tel:+14027399539">402-739-9539</a><br><a href="mailto:patchandpaintbros@gmail.com">patchandpaintbros@gmail.com</a></p></div>
+    <div><strong>CONTACT</strong><p><a href="tel:+14027399539" style="display:inline-block;padding:4px 0">402-739-9539</a><br><a href="mailto:patchandpaintbros@gmail.com">patchandpaintbros@gmail.com</a></p></div>
     <div><strong>SERVICE AREA</strong><p>Omaha · Bellevue · Papillion · La Vista · Gretna · Elkhorn & surrounding areas</p></div>
   </div>
-  <div class="wrap legal-links"><a href="privacy.html">Privacy Policy</a><span aria-hidden="true">·</span><a href="terms.html">Terms of Use</a></div>
+  <div class="wrap legal-links"><a href="privacy.html">Privacy Policy</a><span aria-hidden="true">·</span><a href="terms.html">Terms of Use</a><span aria-hidden="true">·</span><a href="accessibility.html">Accessibility</a><span aria-hidden="true">·</span><button type="button" class="cookie-link">Cookie Settings</button></div>
 </footer>
 
 <a class="estimate-tab" href="index.html#contact">FREE ESTIMATE</a>

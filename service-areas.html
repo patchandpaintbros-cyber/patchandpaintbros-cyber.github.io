@@ -2,37 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-7DB3VY1MFB"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-7DB3VY1MFB');
-  </script>
-
-  <!-- Meta Pixel Code -->
-  <script>
-    !function(f,b,e,v,n,t,s)
-    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-    n.queue=[];t=b.createElement(e);t.async=!0;
-    t.src=v;s=b.getElementsByTagName(e)[0];
-    s.parentNode.insertBefore(t,s)}(window, document,'script',
-    'https://connect.facebook.net/en_US/fbevents.js');
-    fbq('init', '1151958710691620');
-    fbq('track', 'PageView');
-    // Count call/text taps as Contact
-    document.addEventListener('click', function (e) {
-      var link = e.target.closest && e.target.closest('a[href^="tel:"], a[href^="sms:"]');
-      if (link) { fbq('track', 'Contact'); if (window.gtag) gtag('event', link.href.indexOf('sms:') === 0 ? 'text_tap' : 'call_tap'); }
-    });
-  </script>
-  <noscript><img height="1" width="1" alt="" style="display:none"
-  src="https://www.facebook.com/tr?id=1151958710691620&ev=PageView&noscript=1"
-  /></noscript>
-  <!-- End Meta Pixel Code -->
+  <script src="/assets/consent.js?v=1" defer></script>
 
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="description" content="Drywall and painting in Omaha, West Omaha, Elkhorn, Gretna, Papillion, Bellevue, Council Bluffs, and Blair. Free estimates.">
@@ -377,7 +347,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .socials a:focus-visible{outline-color:#fff}
 .form-consent{font-size:12px;color:#6b7680;line-height:1.6;background:none;padding:0}
 .form-consent a{color:var(--navy);text-decoration:underline}
-.legal-links{display:flex;gap:12px;justify-content:center;margin-top:24px;padding-top:24px;border-top:1px solid rgba(255,255,255,.1);font-size:12px}
+.legal-links{flex-wrap:wrap;display:flex;gap:12px;justify-content:center;margin-top:24px;padding-top:24px;border-top:1px solid rgba(255,255,255,.1);font-size:12px}
 .legal-links a{color:#9FAAB2;text-decoration:none}
 .legal-links a:hover{color:var(--gold-light)}
 
@@ -533,6 +503,7 @@ main .eyebrow,.eyebrow.gold,.compare-card figcaption span,.cards .num,.service-d
 .nav-cta,.site-header .site-nav a.nav-cta{color:#101820!important}
 .copyright{color:#858D9E!important}
 </style>
+<style>.skip-link{position:absolute;left:-9999px;top:12px;z-index:100;background:#fff;color:#1E2D3D;padding:12px 18px;font-weight:700}.skip-link:focus{left:12px}</style>
 </head>
 <style id="service-page">
 .svc-hero{min-height:520px}.svc-hero .hero-content h1{font-size:clamp(44px,6.5vw,76px);line-height:.95}
@@ -565,6 +536,7 @@ main .eyebrow,.eyebrow.gold,.compare-card figcaption span,.cards .num,.service-d
 </style>
 
 <body>
+<a class="skip-link" href="#top">Skip to main content</a>
 <div class="utility-bar"><div class="inner"><div><a href="mailto:patchandpaintbros@gmail.com">patchandpaintbros@gmail.com</a></div><div class="socials"><a href="https://www.instagram.com/patchandpaintbros" target="_blank" rel="noopener" aria-label="Instagram"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a><a href="https://www.tiktok.com/@patchandpaintbros" target="_blank" rel="noopener" aria-label="TikTok"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 5.82c-1.02-.95-1.6-2.28-1.6-3.82h-3.1v13.6c0 1.5-1.2 2.7-2.7 2.7a2.7 2.7 0 0 1 0-5.4c.26 0 .51.04.75.1V9.9a6 6 0 1 0 5.05 5.92V9.5a7.2 7.2 0 0 0 4.1 1.28V7.68c-1 0-1.95-.29-2.5-1.86z"/></svg></a><a href="https://www.facebook.com/profile.php?id=61595272553894" target="_blank" rel="noopener" aria-label="Facebook"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M14 8.5V6.6c0-.8.2-1.3 1.4-1.3H17V2.2c-.3 0-1.3-.2-2.5-.2-2.5 0-4.2 1.5-4.2 4.3v2.2H7.6v3.4h2.7V22H14V11.9h2.8l.4-3.4H14z"/></svg></a></div></div></div><header class="site-header">
   <a class="brand" href="/" aria-label="Patch and Paint Bros home"><img src="assets/patch-paint-bros-header-logo.webp" srcset="assets/patch-paint-bros-header-logo-320.webp 320w, assets/patch-paint-bros-header-logo.webp 578w" sizes="(max-width:600px) 160px, 260px" alt="Patch and Paint Bros"></a>
   <button class="menu" aria-label="Open navigation" aria-expanded="false">☰</button>
@@ -595,7 +567,7 @@ main .eyebrow,.eyebrow.gold,.compare-card figcaption span,.cards .num,.service-d
   <div><p class="eyebrow">FREE ESTIMATE</p><h2>Ready for a better<br><em>finished result?</em></h2><p>Text us a few photos or fill out the form, and we'll get you a free estimate.</p>
     <div class="contact-links"><a href="tel:+14027399539">Call · 402-739-9539</a><a href="sms:+14027399539">Text Us Photos</a><a href="mailto:patchandpaintbros@gmail.com">Email Photos</a></div>
   </div>
-  <form class="estimate-form" id="estimate-form" action="https://formspree.io/f/moejqzkp" method="POST"><input type="hidden" name="_subject" value="New Free Estimate Request - PPB Website"><input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0"><div class="form-heading wide"><p class="eyebrow gold">READY TO START?</p><h3>How can we help?</h3><p>Select all that apply and tell us a little about your project.</p></div><label>First Name *<input name="first_name" autocomplete="given-name" required></label><label>Last Name<input name="last_name" autocomplete="family-name"></label><label>Phone *<input name="phone" type="tel" autocomplete="tel" required></label><label>Email<input name="email" type="email" autocomplete="email"></label><label>ZIP Code<input name="zip" inputmode="numeric" autocomplete="postal-code"></label><label>Preferred Contact<select name="contact"><option>Text</option><option>Phone Call</option><option>Email</option></select></label><fieldset class="service-selector wide"><legend>How can we help? Select all that apply</legend><label><input type="checkbox" name="services" value="Basement Finishing">Basement Finishing</label><label><input type="checkbox" name="services" value="Framing">Framing</label><label><input type="checkbox" name="services" value="Residential Drywall">Residential Drywall</label><label><input type="checkbox" name="services" value="Commercial Drywall">Commercial Drywall</label><label><input type="checkbox" name="services" value="Drywall Finishing">Drywall Finishing</label><label><input type="checkbox" name="services" value="Drywall Repair">Drywall Repair</label><label><input type="checkbox" name="services" value="Texture Matching">Texture Matching</label><label><input type="checkbox" name="services" value="Ceiling Repair">Ceiling Repair</label><label><input type="checkbox" name="services" value="Interior Painting">Interior Painting</label><label><input type="checkbox" name="services" value="Exterior Painting">Exterior Painting</label><label><input type="checkbox" name="services" value="Cabinet Painting">Cabinet Painting</label><label><input type="checkbox" name="services" value="Deck / Fence Staining">Deck / Fence Staining</label><label><input type="checkbox" name="services" value="Surface Preparation">Surface Preparation</label><label><input type="checkbox" name="services" value="Other">Other</label></fieldset><label class="wide">Tell us about your project *<textarea name="project" rows="5" required></textarea></label><p class="wide photo-note"><strong>Have photos?</strong> Text them to <a href="sms:+14027399539">402-739-9539</a>.</p><p class="wide form-consent">By submitting this form, you're asking Patch and Paint Bros for a free estimate. We'll use the details above only to respond to and manage your estimate request &mdash; see our <a href="privacy.html">Privacy Policy</a> for how your information is handled. We won't sign you up for marketing just for requesting an estimate.</p><button class="btn wide ppb-submit" type="submit">Request My Free Estimate →</button><p class="wide ppb-form-help">No obligation to hire. We’ll contact you about your project using the details you provide.</p></form>
+  <form class="estimate-form" id="estimate-form" action="https://formspree.io/f/moejqzkp" method="POST"><input type="hidden" name="_subject" value="New Free Estimate Request - PPB Website"><input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0"><div class="form-heading wide"><p class="eyebrow gold">READY TO START?</p><h3>How can we help?</h3><p>Select all that apply and tell us a little about your project.</p></div><label>First Name *<input name="first_name" autocomplete="given-name" required></label><label>Last Name<input name="last_name" autocomplete="family-name"></label><label>Phone *<input name="phone" type="tel" autocomplete="tel" required></label><label>Email<input name="email" type="email" autocomplete="email"></label><label>ZIP Code<input name="zip" inputmode="numeric" autocomplete="postal-code"></label><label>Preferred Contact<select name="contact"><option>Text</option><option>Phone Call</option><option>Email</option></select></label><fieldset class="service-selector wide"><legend>How can we help? Select all that apply</legend><label><input type="checkbox" name="services" value="Basement Finishing">Basement Finishing</label><label><input type="checkbox" name="services" value="Framing">Framing</label><label><input type="checkbox" name="services" value="Residential Drywall">Residential Drywall</label><label><input type="checkbox" name="services" value="Commercial Drywall">Commercial Drywall</label><label><input type="checkbox" name="services" value="Drywall Finishing">Drywall Finishing</label><label><input type="checkbox" name="services" value="Drywall Repair">Drywall Repair</label><label><input type="checkbox" name="services" value="Texture Matching">Texture Matching</label><label><input type="checkbox" name="services" value="Ceiling Repair">Ceiling Repair</label><label><input type="checkbox" name="services" value="Interior Painting">Interior Painting</label><label><input type="checkbox" name="services" value="Exterior Painting">Exterior Painting</label><label><input type="checkbox" name="services" value="Cabinet Painting">Cabinet Painting</label><label><input type="checkbox" name="services" value="Deck / Fence Staining">Deck / Fence Staining</label><label><input type="checkbox" name="services" value="Surface Preparation">Surface Preparation</label><label><input type="checkbox" name="services" value="Other">Other</label></fieldset><label class="wide">Tell us about your project *<textarea name="project" rows="5" required></textarea></label><p class="wide photo-note"><strong>Have photos?</strong> Text them to <a href="sms:+14027399539">402-739-9539</a>.</p><p class="wide form-consent">By submitting this form, you're asking Patch and Paint Bros for a free estimate. We'll use the details above only to respond to and manage your estimate request &mdash; see our <a href="privacy.html">Privacy Policy</a> for how your information is handled. It's OK for us to call, text or email you about this request. Message and data rates may apply. Reply STOP to a text anytime and we'll stop. We won't sign you up for marketing just for requesting an estimate.</p><button class="btn wide ppb-submit" type="submit">Request My Free Estimate →</button><p class="wide ppb-form-help">No obligation to hire. We’ll contact you about your project using the details you provide.</p></form>
 </section>
 </main>
 
@@ -607,7 +579,7 @@ main .eyebrow,.eyebrow.gold,.compare-card figcaption span,.cards .num,.service-d
   <div><b>Contact</b><a href="tel:+14027399539">402-739-9539</a><a href="mailto:patchandpaintbros@gmail.com">patchandpaintbros@gmail.com</a><span>Mon–Sat · 7am–6pm</span></div>
   </div><p class="copyright">© 2026 Patch and Paint Bros. All rights reserved.</p></div>
 <div class="wrap footer-extra footer-follow"><div><strong>FOLLOW OUR WORK</strong><p><a href="https://www.instagram.com/patchandpaintbros" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.tiktok.com/@patchandpaintbros" target="_blank" rel="noopener">TikTok</a> · <a href="https://www.facebook.com/profile.php?id=61595272553894" target="_blank" rel="noopener">Facebook</a></p></div></div>
-<div class="wrap legal-links"><a href="privacy.html">Privacy Policy</a><span aria-hidden="true">·</span><a href="terms.html">Terms of Use</a></div></footer>
+<div class="wrap legal-links"><a href="privacy.html">Privacy Policy</a><span aria-hidden="true">·</span><a href="terms.html">Terms of Use</a><span aria-hidden="true">·</span><a href="accessibility.html">Accessibility</a><span aria-hidden="true">·</span><button type="button" class="cookie-link">Cookie Settings</button></div></footer>
 
 <nav class="mobile-action-bar" aria-label="Quick contact">
   <a href="tel:+14027399539"><span>CALL</span><b>402-739-9539</b></a>

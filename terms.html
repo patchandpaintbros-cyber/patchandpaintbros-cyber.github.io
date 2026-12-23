@@ -2,37 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-7DB3VY1MFB"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-7DB3VY1MFB');
-  </script>
-
-  <!-- Meta Pixel Code -->
-  <script>
-    !function(f,b,e,v,n,t,s)
-    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-    n.queue=[];t=b.createElement(e);t.async=!0;
-    t.src=v;s=b.getElementsByTagName(e)[0];
-    s.parentNode.insertBefore(t,s)}(window, document,'script',
-    'https://connect.facebook.net/en_US/fbevents.js');
-    fbq('init', '1151958710691620');
-    fbq('track', 'PageView');
-    // Count call/text taps as Contact
-    document.addEventListener('click', function (e) {
-      var link = e.target.closest && e.target.closest('a[href^="tel:"], a[href^="sms:"]');
-      if (link) { fbq('track', 'Contact'); if (window.gtag) gtag('event', link.href.indexOf('sms:') === 0 ? 'text_tap' : 'call_tap'); }
-    });
-  </script>
-  <noscript><img height="1" width="1" alt="" style="display:none"
-  src="https://www.facebook.com/tr?id=1151958710691620&ev=PageView&noscript=1"
-  /></noscript>
-  <!-- End Meta Pixel Code -->
+  <script src="/assets/consent.js?v=1" defer></script>
 
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="description" content="Terms of use for the Patch and Paint Bros website.">
@@ -83,7 +53,7 @@
     .footer-inner{width:min(1160px,calc(100% - 40px));margin:auto;display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:center}
     .footer-inner a{color:#C7CFD6;text-decoration:none;font-size:13px}
     .footer-inner a:hover{color:var(--gold-light)}
-    .legal-links{width:min(1160px,calc(100% - 40px));margin:24px auto 0;padding-top:24px;border-top:1px solid rgba(255,255,255,.1);display:flex;gap:12px;font-size:12px}
+    .legal-links{flex-wrap:wrap;width:min(1160px,calc(100% - 40px));margin:24px auto 0;padding-top:24px;border-top:1px solid rgba(255,255,255,.1);display:flex;gap:12px;font-size:12px}
     .legal-links a{color:#9FAAB2;text-decoration:none}
     .legal-links a:hover{color:var(--gold-light)}
   </style>
@@ -113,7 +83,7 @@ main .eyebrow,.eyebrow.gold,.compare-card figcaption span,.cards .num,.service-d
   <div class="wrap">
     <p class="eyebrow">Legal</p>
     <h1>Terms of Use</h1>
-    <p class="updated">Last updated: October 5, 2026</p>
+    <p class="updated">Last updated: December 23, 2026</p>
 
     <p>These are the terms for using this <strong>website</strong> &mdash; patchandpaintbros.com and its pages. They're separate from any agreement for actual drywall or painting work, which is handled directly between you and Patch and Paint Bros, in writing, before any job begins.</p>
 
@@ -135,6 +105,18 @@ main .eyebrow,.eyebrow.gold,.compare-card figcaption span,.cards .num,.service-d
     <h2>No warranty on the website itself</h2>
     <p>This website is provided as-is. We make reasonable efforts to keep it working and available, but we don't guarantee it will always be free of interruptions or technical issues.</p>
 
+    <h2>Limits on our responsibility</h2>
+    <p>As far as the law allows, Patch and Paint Bros isn't responsible for losses that come from using this website or relying only on what it says, such as downtime, a mistake on a page, or a form that didn't go through. This covers the website only. It doesn't change your rights under a signed job agreement or any right the law says can't be waived.</p>
+
+    <h2>Photos, tips and prices</h2>
+    <p>Photos show real past jobs. Every house is different, so your result, price and schedule may be different too. Tips on this site are general information, not a substitute for someone looking at your project in person. A price range sent by text is only a rough starting point.</p>
+
+    <h2>Links to other sites</h2>
+    <p>We link to sites like Google, Facebook, Instagram and TikTok. We don't run them, and their own terms and privacy policies apply.</p>
+
+    <h2>Photo or copyright concerns</h2>
+    <p>If you see a photo of your property you'd like taken down, or think something here belongs to you, call, text or email us and we'll look into it right away.</p>
+
     <h2>Governing law</h2>
     <p>These terms are governed by the laws of the State of Nebraska.</p>
 
@@ -152,7 +134,7 @@ main .eyebrow,.eyebrow.gold,.compare-card figcaption span,.cards .num,.service-d
     <a href="tel:+14027399539">402-739-9539</a>
     <a href="mailto:patchandpaintbros@gmail.com">patchandpaintbros@gmail.com</a>
   </div>
-  <div class="legal-links"><a href="index.html">Home</a><span aria-hidden="true">·</span><a href="gallery.html">Gallery</a><span aria-hidden="true">·</span><a href="privacy.html">Privacy Policy</a><span aria-hidden="true">·</span><a href="terms.html">Terms of Use</a></div>
+  <div class="legal-links"><a href="index.html">Home</a><span aria-hidden="true">·</span><a href="gallery.html">Gallery</a><span aria-hidden="true">·</span><a href="privacy.html">Privacy Policy</a><span aria-hidden="true">·</span><a href="terms.html">Terms of Use</a><span aria-hidden="true">·</span><a href="accessibility.html">Accessibility</a><span aria-hidden="true">·</span><button type="button" class="cookie-link">Cookie Settings</button></div>
 </footer>
 </body>
 </html>
