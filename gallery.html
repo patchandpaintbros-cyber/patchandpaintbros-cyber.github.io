@@ -397,7 +397,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .compare-card figcaption span{display:block;font-size:10px;font-weight:800;letter-spacing:.16em;color:var(--gold)}
 .compare-card figcaption strong{display:block;font:700 22px "Playfair Display","Playfair Fallback",Georgia,serif;margin:6px 0}
 .compare-card figcaption p{margin:0;font-size:13px;line-height:1.6;color:#66727a}
-.compare-card figcaption small{display:block;margin-top:6px;font-size:11px;color:#8a949a}
+.compare-card figcaption small{display:block;margin-top:6px;font-size:11.5px;color:#5b6670}
 .compare-hint{text-align:center;font-size:12px;color:#66727a;margin:18px 0 0}
 .video-trio{display:grid;grid-template-columns:repeat(3,minmax(0,300px));gap:22px;justify-content:center}
 .video-trio figure{margin:0}
@@ -408,10 +408,15 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 
 /* Gallery organized by job (10/25/26) */
 .job-list{display:grid;gap:54px}
-.job-block[hidden]{display:none}
+.job-block[hidden],.job-group[hidden]{display:none}
+.job-group{display:grid;gap:44px}.job-list>.job-group+.job-group{border-top:1px solid #e7dfcd;padding-top:54px}
+.group-head h3{font-family:"Playfair Display","Playfair Fallback",Georgia,serif;font-size:clamp(32px,4.4vw,46px);color:var(--deep);margin:0 0 6px}.group-head p{margin:0;font-size:15px;color:#5b6670}
+.job-note{font-size:12px!important;font-style:italic;margin-top:4px!important}
+.job-media.six{grid-template-columns:repeat(3,1fr);max-width:900px}
+@media(max-width:600px){.job-media,.job-media.six{grid-template-columns:1fr 1fr}.job-media.odd-first .job-tile:first-child,.job-media.odd-last .job-tile:last-child{grid-column:1/-1;aspect-ratio:1/1}.job-tile .ba-slider .ba-lbl{font-size:8px;padding:4px 6px;top:8px;letter-spacing:.03em}.job-tile .ba-slider .ba-lbl.l{left:6px}.job-tile .ba-slider .ba-lbl.r{right:6px}}
 .job-head{border-left:3px solid var(--gold);padding-left:16px;margin-bottom:18px;max-width:720px}
 .job-head span{display:block;font-size:10px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#8C7241;margin-bottom:6px}
-.job-head h3{font-family:"Playfair Display","Playfair Fallback",Georgia,serif;font-size:clamp(24px,3vw,32px);color:var(--deep);margin:0 0 6px}
+.job-head h4{font-family:"Playfair Display","Playfair Fallback",Georgia,serif;font-size:clamp(21px,2.4vw,27px);color:var(--deep);margin:0 0 6px}
 .job-head p{margin:0;font-size:14px;line-height:1.6;color:#5b6670}
 .job-media{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}
 .job-tile{position:relative;aspect-ratio:4/5;overflow:hidden;background:var(--deep);border-radius:4px}
@@ -458,7 +463,7 @@ main .eyebrow,.eyebrow.gold,.compare-card figcaption span,.cards .num,.service-d
   <div class="wrap gallery-hero-inner">
     <p class="eyebrow gold">PATCH AND PAINT BROS PROJECTS</p>
     <h1>Work that speaks<br>for itself.</h1>
-    <p>Drywall finishing, repairs, texture work, and interior & exterior painting throughout the Omaha metro.</p>
+    <p>Basements, drywall, painting, cabinets and decks around the Omaha metro.</p>
     <div class="hero-actions">
       <a class="btn" href="index.html#contact">Request a Free Estimate →</a>
       <a class="btn outline light" href="tel:+14027399539">Call 402-739-9539</a>
@@ -473,141 +478,308 @@ main .eyebrow,.eyebrow.gold,.compare-card figcaption span,.cards .num,.service-d
         <p class="eyebrow">OUR WORK</p>
         <h2>Project Gallery</h2>
       </div>
-      <p>Real photos from our own jobs around the Omaha metro. No stock photos.</p>
+      <p>Every photo here is from one of our own jobs. Pick a type of work, or scroll through them all.</p>
     </div>
 
     <div class="gallery-filters" aria-label="Gallery categories">
       <button class="gallery-filter active" data-filter="all">All Projects</button>
+      <button class="gallery-filter" data-filter="basement">Basements</button>
+      <button class="gallery-filter" data-filter="exterior">House Exteriors</button>
+      <button class="gallery-filter" data-filter="interior">Rooms &amp; Cabinets</button>
+      <button class="gallery-filter" data-filter="deck">Decks</button>
       <button class="gallery-filter" data-filter="drywall">Drywall</button>
       <button class="gallery-filter" data-filter="repair">Repairs</button>
-      <button class="gallery-filter" data-filter="interior">Interior Painting</button>
-      <button class="gallery-filter" data-filter="exterior">Exterior &amp; Decks</button>
+      <button class="gallery-filter" data-filter="commercial">Businesses</button>
     </div>
 
     <div class="job-list">
-      <article class="job-block" data-category="repair interior">
-        <div class="job-head"><span>Drywall Repair + Interior Painting · Omaha</span><h3>Three Floors, Top to Bottom</h3><p>Three floors of drywall patched and finished, then every room painted. Drag the sliders to compare.</p></div>
+     <section class="job-group"><div class="group-head"><h3>Basements</h3><p>Finished rooms, from bare drywall to paint.</p></div>
+      <article class="job-block" data-category="basement drywall interior">
+        <div class="job-head"><span>Basement Finishing · Omaha metro</span><h4>A Whole Extra Floor</h4><p>We did the drywall, paint, ceiling, trim, doors, window wells and stairs. We even painted the cabinets.</p></div>
+        <div class="job-media six">
+          <div class="job-tile"><img src="assets/photos/finished-basement-1.webp" alt="Big finished basement room with painted walls, white trim and ceiling lights" loading="lazy"></div>
+          <div class="job-tile project-media" data-video="assets/video/finished-basement.mp4"><img src="assets/photos/finished-basement-6.webp" alt="Walk through the finished basement (video)" loading="lazy"><span class="ba-tag">Video</span></div>
+          <div class="job-tile"><img src="assets/photos/finished-basement-3.webp" alt="Basement window with white trim" loading="lazy"></div>
+          <div class="job-tile"><img src="assets/photos/finished-basement-4.webp" alt="Closet with white door and trim" loading="lazy"></div>
+          <div class="job-tile"><img src="assets/photos/finished-basement-2.webp" alt="Painted walls and white baseboards by the hallway" loading="lazy"></div>
+          <div class="job-tile"><img src="assets/photos/finished-basement-5.webp" alt="Basement stairs with white trim" loading="lazy"></div>
+        </div>
+      </article>
+      <article class="job-block" data-category="basement drywall repair interior">
+        <div class="job-head"><span>Basement Remodel · Elkhorn</span><h4>Yes, It’s the Same Room</h4><p>We covered the holes and seams, matched the texture, then painted the walls, ceiling, doors and trim. That black wall used to be a chalkboard. Drag the sliders to compare.</p><p class="job-note">We edited the homeowner’s things out of the after photos.</p></div>
+        <div class="job-media six">
+          <div class="job-tile"><div class="ba-slider"><img src="assets/photos/elkhorn-pair-3-after.webp" alt="After: the same wall smooth and painted light gray" loading="lazy"><img class="ba-before" src="assets/photos/elkhorn-pair-3-before.webp" alt="Before paint: black chalkboard wall with patches" loading="lazy"><span class="ba-lbl l">Before paint</span><span class="ba-lbl r">After</span><input type="range" min="0" max="100" value="50" aria-label="Drag to compare before and after, chalkboard wall"><span class="ba-line"></span><span class="ba-knob"><svg viewBox="0 0 24 24"><path d="M8.5 6 3 12l5.5 6V6zm7 0v12L21 12l-5.5-6z"/></svg></span></div></div>
+          <div class="job-tile"><div class="ba-slider"><img src="assets/photos/elkhorn-pair-2-after.webp" alt="After: the same closet painted, with white doors and trim" loading="lazy"><img class="ba-before" src="assets/photos/elkhorn-pair-2-before.webp" alt="Before paint: bedroom closet with patched walls" loading="lazy"><span class="ba-lbl l">Before paint</span><span class="ba-lbl r">After</span><input type="range" min="0" max="100" value="50" aria-label="Drag to compare before and after, closet"><span class="ba-line"></span><span class="ba-knob"><svg viewBox="0 0 24 24"><path d="M8.5 6 3 12l5.5 6V6zm7 0v12L21 12l-5.5-6z"/></svg></span></div></div>
+          <div class="job-tile"><div class="ba-slider"><img src="assets/photos/elkhorn-pair-1-after.webp" alt="After: the same corner painted with white baseboards" loading="lazy"><img class="ba-before" src="assets/photos/elkhorn-pair-1-before.webp" alt="Before paint: bedroom corner with new drywall at the bottom and patched walls" loading="lazy"><span class="ba-lbl l">Before paint</span><span class="ba-lbl r">After</span><input type="range" min="0" max="100" value="50" aria-label="Drag to compare before and after, bedroom corner"><span class="ba-line"></span><span class="ba-knob"><svg viewBox="0 0 24 24"><path d="M8.5 6 3 12l5.5 6V6zm7 0v12L21 12l-5.5-6z"/></svg></span></div></div>
+          <div class="job-tile"><div class="ba-slider"><img src="assets/photos/elkhorn-pair-4-after.webp" alt="After: the same doorway painted, with a white door" loading="lazy"><img class="ba-before" src="assets/photos/elkhorn-pair-4-before.webp" alt="Before paint: bedroom doorway with taped and mudded drywall" loading="lazy"><span class="ba-lbl l">Before paint</span><span class="ba-lbl r">After</span><input type="range" min="0" max="100" value="50" aria-label="Drag to compare before and after, bedroom door"><span class="ba-line"></span><span class="ba-knob"><svg viewBox="0 0 24 24"><path d="M8.5 6 3 12l5.5 6V6zm7 0v12L21 12l-5.5-6z"/></svg></span></div></div>
+          <div class="job-tile"><div class="ba-slider"><img src="assets/photos/elkhorn-pair-5-after.webp" alt="After: the same doorway painted, with a white door" loading="lazy"><img class="ba-before" src="assets/photos/elkhorn-pair-5-before.webp" alt="Before paint: second bedroom doorway with new and patched drywall" loading="lazy"><span class="ba-lbl l">Before paint</span><span class="ba-lbl r">After</span><input type="range" min="0" max="100" value="50" aria-label="Drag to compare before and after, second bedroom door"><span class="ba-line"></span><span class="ba-knob"><svg viewBox="0 0 24 24"><path d="M8.5 6 3 12l5.5 6V6zm7 0v12L21 12l-5.5-6z"/></svg></span></div></div>
+          <div class="job-tile project-media" data-video="assets/video/elkhorn-start-to-finish.mp4"><img src="assets/photos/elkhorn-doors.webp" alt="The whole job, from mud to paint (video)" loading="lazy"><span class="ba-tag">Video</span></div>
+        </div>
+      </article>
+      <article class="job-block" data-category="basement drywall">
+        <div class="job-head"><span>Basement Drywall · Bellevue</span><h4>Smooth and Ready for Paint</h4><p>Every wall in this basement is mudded, sanded and ready for its first coat of paint.</p></div>
+        <div class="job-media odd-first">
+          <div class="job-tile"><img src="assets/photos/basement-bellevue-1-web.webp" alt="Smooth basement wall in Bellevue, ready for paint" loading="lazy"></div>
+          <div class="job-tile"><img src="assets/photos/basement-bellevue-2-web.webp" alt="Basement hallway with smooth new walls" loading="lazy"></div>
+          <div class="job-tile"><img src="assets/photos/basement-bellevue-4-web.webp" alt="Smooth wall opening into the big room" loading="lazy"></div>
+        </div>
+      </article>
+      <article class="job-block" data-category="basement drywall">
+        <div class="job-head"><span>Basement Drywall · Omaha metro</span><h4>The Part Nobody Sees</h4><p>Every seam, screw and corner gets covered and smoothed out. That’s what makes the paint look good later.</p></div>
+        <div class="job-media odd-first">
+          <div class="job-tile"><img src="assets/photos/basement-room-1.webp" alt="Basement wall with every seam and screw covered in mud" loading="lazy"></div>
+          <div class="job-tile"><img src="assets/photos/basement-room-2.webp" alt="Mudded walls around a basement window" loading="lazy"></div>
+          <div class="job-tile"><img src="assets/photos/basement-room-3.webp" alt="Mudded wall next to the open room" loading="lazy"></div>
+        </div>
+      </article>
+      <article class="job-block" data-category="basement drywall">
+        <div class="job-head"><span>Basement Drywall · Omaha metro</span><h4>From Bare Board to Mudded</h4><p>Same rooms, same angle. First the bare drywall, then every seam taped and covered with mud.</p></div>
+        <div class="job-media odd-last">
+          <div class="job-tile"><img src="assets/photos/basement-blue-before-web.webp" alt="Blue drywall just hung, seams still open" loading="lazy"><span class="ba-tag">Before</span></div>
+          <div class="job-tile"><img src="assets/photos/basement-blue-after-web.webp" alt="Same room with the seams taped and mudded" loading="lazy"><span class="ba-tag">After</span></div>
+          <div class="job-tile"><img src="assets/photos/basement-room-before-web.webp" alt="Small basement room with bare drywall" loading="lazy"><span class="ba-tag">Before</span></div>
+          <div class="job-tile"><img src="assets/photos/basement-room-after-web.webp" alt="Same room taped and mudded" loading="lazy"><span class="ba-tag">After</span></div>
+          <div class="job-tile project-media" data-video="assets/video/basement-drywall-hd.mp4"><img src="assets/photos/basement-drywall-hd-poster.jpg" alt="Basement drywall, start to finish (video)" loading="lazy"><span class="ba-tag">Video</span></div>
+        </div>
+      </article>
+     </section>
+     <section class="job-group"><div class="group-head"><h3>House Exteriors</h3><p>Siding, brick, trim, porches and garage doors.</p></div>
+      <article class="job-block" data-category="exterior">
+        <div class="job-head"><span>Exterior Painting · Omaha metro</span><h4>Keep the Brick, Paint the Rest</h4><p>White siding with the trim and garage door in black, so the white really pops next to the brick.</p></div>
         <div class="job-media">
-          <div class="job-tile"><div class="ba-slider"><img src="assets/photos/ba-dining-drywall-after-web.webp" alt="After: dining room drywall" loading="lazy"><img class="ba-before" src="assets/photos/ba-dining-drywall-before-web.webp" alt="Before: dining room drywall" loading="lazy"><span class="ba-lbl l">Before</span><span class="ba-lbl r">After</span><input type="range" min="0" max="100" value="50" aria-label="Drag to compare before and after"><span class="ba-line"></span><span class="ba-knob"><svg viewBox="0 0 24 24"><path d="M8.5 6 3 12l5.5 6V6zm7 0v12L21 12l-5.5-6z"/></svg></span></div></div>
-          <div class="job-tile"><div class="ba-slider"><img src="assets/photos/ba-bedroom-drywall-after-web.webp" alt="After: bedroom walls finished smooth and paint-ready" loading="lazy"><img class="ba-before" src="assets/photos/ba-bedroom-drywall-before-web.webp" alt="Before: bedroom walls patched and stained" loading="lazy"><span class="ba-lbl l">Before</span><span class="ba-lbl r">After</span><input type="range" min="0" max="100" value="50" aria-label="Drag to compare before and after"><span class="ba-line"></span><span class="ba-knob"><svg viewBox="0 0 24 24"><path d="M8.5 6 3 12l5.5 6V6zm7 0v12L21 12l-5.5-6z"/></svg></span></div></div>
-          <div class="job-tile"><div class="ba-slider"><img src="assets/photos/ba-stairs-paint-after-web.webp" alt="After: staircase railing" loading="lazy"><img class="ba-before" src="assets/photos/ba-stairs-paint-before-web.webp" alt="Before: staircase railing" loading="lazy"><span class="ba-lbl l">Before</span><span class="ba-lbl r">After</span><input type="range" min="0" max="100" value="50" aria-label="Drag to compare before and after"><span class="ba-line"></span><span class="ba-knob"><svg viewBox="0 0 24 24"><path d="M8.5 6 3 12l5.5 6V6zm7 0v12L21 12l-5.5-6z"/></svg></span></div></div>
-          <div class="job-tile project-media" data-video="assets/video/full-house-paint-split.mp4"><img src="assets/photos/full-house-paint-split-poster.jpg" alt="Room by room before and after (video)" loading="lazy"><span class="ba-tag">Video</span></div>
+          <div class="job-tile"><img src="assets/photos/white-and-brick-1.webp" alt="White siding with black trim and a black garage door" loading="lazy"></div>
+          <div class="job-tile"><img src="assets/photos/white-and-brick-2.webp" alt="Arched window with fresh black trim" loading="lazy"></div>
+          <div class="job-tile"><img src="assets/photos/white-and-brick-4.webp" alt="Front entry with white walls, black trim and red brick" loading="lazy"></div>
+          <div class="job-tile project-media" data-video="assets/video/white-and-brick.mp4"><img src="assets/photos/white-and-brick-3.webp" alt="Walk around the white and brick house (video)" loading="lazy"><span class="ba-tag">Video</span></div>
+        </div>
+      </article>
+      <article class="job-block" data-category="exterior">
+        <div class="job-head"><span>Exterior Painting · Omaha metro</span><h4>Fresh From Top to Bottom</h4><p>We painted the siding a clean white and did the trim in black.</p></div>
+        <div class="job-media">
+          <div class="job-tile"><img src="assets/photos/white-siding-black-trim-1.webp" alt="White house front with black trim" loading="lazy"></div>
+          <div class="job-tile project-media" data-video="assets/video/white-siding-black-trim.mp4"><img src="assets/photos/white-siding-black-trim-2.webp" alt="Walk around the white house with black trim (video)" loading="lazy"><span class="ba-tag">Video</span></div>
+          <div class="job-tile"><img src="assets/photos/white-siding-black-trim-3.webp" alt="White siding and black window trim over brick" loading="lazy"></div>
+          <div class="job-tile"><img src="assets/photos/white-siding-black-trim-4.webp" alt="Side of the house with three black trimmed windows" loading="lazy"></div>
+        </div>
+      </article>
+      <article class="job-block" data-category="exterior">
+        <div class="job-head"><span>Exterior Painting · Omaha metro</span><h4>White All the Way Around</h4><p>We painted this whole house white, every side, and finished it with black trim.</p></div>
+        <div class="job-media">
+          <div class="job-tile"><img src="assets/photos/white-house-4.webp" alt="White house and garage with black trim" loading="lazy"></div>
+          <div class="job-tile project-media" data-video="assets/video/white-house.mp4"><img src="assets/photos/white-house-1.webp" alt="Walk around the white house (video)" loading="lazy"><span class="ba-tag">Video</span></div>
+          <div class="job-tile"><img src="assets/photos/white-house-2.webp" alt="White siding with black window trim" loading="lazy"></div>
+          <div class="job-tile"><img src="assets/photos/white-house-3.webp" alt="Back of the white house with black trim" loading="lazy"></div>
+        </div>
+      </article>
+      <article class="job-block" data-category="exterior">
+        <div class="job-head"><span>Exterior Painting · Papillion</span><h4>White House, Navy Shutters</h4><p>Fresh white siding and trim. We painted the navy shutters too.</p></div>
+        <div class="job-media">
+          <div class="job-tile"><img src="assets/photos/papillion-house-1.webp" alt="Two-story white house with navy shutters" loading="lazy"></div>
+          <div class="job-tile project-media" data-video="assets/video/papillion-house.mp4"><img src="assets/photos/papillion-house-4.webp" alt="Walk around the white house with navy shutters (video)" loading="lazy"><span class="ba-tag">Video</span></div>
+          <div class="job-tile"><img src="assets/photos/papillion-house-2.webp" alt="White garage and siding" loading="lazy"></div>
+          <div class="job-tile"><img src="assets/photos/papillion-house-3.webp" alt="Back of the white house" loading="lazy"></div>
+        </div>
+      </article>
+      <article class="job-block" data-category="exterior deck">
+        <div class="job-head"><span>Exterior Painting · Omaha</span><h4>From Tan to Dark</h4><p>We painted the whole outside, siding, brick and trim, from tan to dark, warm brown-gray colors. We did the back deck too, right up to the shade cover. (The blue at the bottom of the before photo is primer.)</p></div>
+        <div class="job-media odd-last">
+          <div class="job-tile"><img src="assets/photos/dark-house-before.webp" alt="Tan siding before painting, with primer on the bottom" loading="lazy"><span class="ba-tag">Before</span></div>
+          <div class="job-tile"><img src="assets/photos/dark-house-after.webp" alt="Same wall painted a dark brown-gray" loading="lazy"><span class="ba-tag">After</span></div>
+          <div class="job-tile"><img src="assets/photos/dark-house-1.webp" alt="Back deck and shade cover painted dark" loading="lazy"></div>
+          <div class="job-tile"><img src="assets/photos/dark-house-2.webp" alt="Dark painted deck stairs and railing" loading="lazy"></div>
+          <div class="job-tile project-media" data-video="assets/video/lawyer-ladies.mp4"><img src="assets/photos/lawyer-ladies-poster.jpg" alt="Tan to dark, before, during and after (video)" loading="lazy"><span class="ba-tag">Video</span></div>
+        </div>
+      </article>
+      <article class="job-block" data-category="exterior">
+        <div class="job-head"><span>Exterior Painting · Iowa</span><h4>Primer to Chocolate Brown</h4><p>A full color change: primer first, then deep brown siding with white trim on every side.</p></div>
+        <div class="job-media odd-first">
+          <div class="job-tile"><img src="assets/photos/milton-exterior-1-web.webp" alt="Finished brown house with white trim" loading="lazy"></div>
+          <div class="job-tile project-media" data-video="assets/video/milton-working.mp4"><img src="assets/photos/milton-exterior-porch-web.webp" alt="Spraying the brown siding (video)" loading="lazy"><span class="ba-tag">Video</span></div>
+          <div class="job-tile project-media" data-video="assets/video/milton-before-after.mp4"><img src="assets/photos/milton-before-after-poster-web.webp" alt="Primer to finished, side by side (video)" loading="lazy"><span class="ba-tag">Video</span></div>
+        </div>
+      </article>
+      <article class="job-block" data-category="exterior">
+        <div class="job-head"><span>Exterior Painting · Bellevue</span><h4>Every Building on the Lot</h4><p>The house, the big garage and even the dog house, all painted fresh.</p></div>
+        <div class="job-media odd-first">
+          <div class="job-tile project-media" data-video="assets/video/tia-tita-main-house-hd.mp4"><img src="assets/photos/tia-tita-main-house-web.webp" alt="White house with dark trim and garage doors (video)" loading="lazy"><span class="ba-tag">Video</span></div>
+          <div class="job-tile project-media" data-video="assets/video/tia-tita-garage-hd.mp4"><img src="assets/photos/tia-tita-garage-side-web.webp" alt="Big garage painted white with dark trim (video)" loading="lazy"><span class="ba-tag">Video</span></div>
+          <div class="job-tile project-media" data-video="assets/video/tia-tita-doghouse-hd.mp4"><img src="assets/photos/tia-tita-doghouse-web.webp" alt="Dog house painted white with dark trim (video)" loading="lazy"><span class="ba-tag">Video</span></div>
+        </div>
+      </article>
+      <article class="job-block" data-category="exterior deck">
+        <div class="job-head"><span>Exterior Painting + Deck · Omaha metro</span><h4>Gray House, Khaki Deck</h4><p>We painted this house all the way around: siding, trim and front porch. Out back, we did the deck, the gate and the fence too.</p></div>
+        <div class="job-media odd-first">
+          <div class="job-tile"><img src="assets/photos/gray-house-2.webp" alt="Gray house with white trim and a front porch" loading="lazy"></div>
+          <div class="job-tile project-media" data-video="assets/video/gray-house-2.mp4"><img src="assets/photos/gray-house-1.webp" alt="Walk around the gray house (video)" loading="lazy"><span class="ba-tag">Video</span></div>
+          <div class="job-tile"><img src="assets/photos/gray-house-3.webp" alt="Side of the porch and siding" loading="lazy"></div>
+          <div class="job-tile"><img src="assets/photos/gray-house-deck-1.webp" alt="Khaki deck railing against the gray house" loading="lazy"></div>
+          <div class="job-tile project-media" data-video="assets/video/gray-house-deck.mp4"><img src="assets/photos/gray-house-deck-2.webp" alt="Khaki deck, gate and fence (video)" loading="lazy"><span class="ba-tag">Video</span></div>
+        </div>
+      </article>
+      <article class="job-block" data-category="exterior commercial">
+        <div class="job-head"><span>Exterior Painting · Apartment Building</span><h4>Big Building, Same Care</h4><p>We painted the balconies and the trim black on this apartment building, top floor to bottom.</p></div>
+        <div class="job-media">
+          <div class="job-tile"><img src="assets/photos/apartment-building-1.webp" alt="Brick apartment building with fresh dark trim" loading="lazy"></div>
+          <div class="job-tile project-media" data-video="assets/video/apartment-building.mp4"><img src="assets/photos/apartment-building-2.webp" alt="Walk around the apartment building (video)" loading="lazy"><span class="ba-tag">Video</span></div>
+          <div class="job-tile"><img src="assets/photos/apartment-building-3.webp" alt="Two repainted balconies" loading="lazy"></div>
+          <div class="job-tile"><img src="assets/photos/apartment-building-4.webp" alt="Dark painted balconies and window panels" loading="lazy"></div>
+        </div>
+      </article>
+     </section>
+     <section class="job-group"><div class="group-head"><h3>Rooms &amp; Cabinets</h3><p>Kitchens, built-ins, stairs and whole houses.</p></div>
+      <article class="job-block" data-category="interior">
+        <div class="job-head"><span>Cabinet Painting · Omaha metro</span><h4>You Don’t Always Need a New Kitchen</h4><p>We painted these cabinets, every door and drawer, and kept the paint off everything else.</p></div>
+        <div class="job-media odd-first">
+          <div class="job-tile"><img src="assets/photos/kitchen-cabinets-1.webp" alt="Kitchen with light painted cabinets" loading="lazy"></div>
+          <div class="job-tile project-media" data-video="assets/video/kitchen-cabinets.mp4"><img src="assets/photos/kitchen-cabinets-5.webp" alt="Look around the painted kitchen cabinets (video)" loading="lazy"><span class="ba-tag">Video</span></div>
+          <div class="job-tile"><img src="assets/photos/kitchen-cabinets-2.webp" alt="Painted cabinets by the sink" loading="lazy"></div>
+          <div class="job-tile"><img src="assets/photos/kitchen-cabinets-3.webp" alt="Painted cabinets around the fridge" loading="lazy"></div>
+          <div class="job-tile"><img src="assets/photos/kitchen-cabinets-4.webp" alt="Close-up of the painted doors and drawers" loading="lazy"></div>
+        </div>
+      </article>
+      <article class="job-block" data-category="repair drywall interior">
+        <div class="job-head"><span>Drywall Repair + Interior Painting · Omaha</span><h4>Three Floors, Top to Bottom</h4><p>We patched and smoothed the walls on all three floors, then painted. Drag the sliders to compare.</p></div>
+        <div class="job-media six">
+          <div class="job-tile"><div class="ba-slider"><img src="assets/photos/ba-dining-drywall-after-web.webp" alt="After: the same dining room with smooth walls, ready for paint" loading="lazy"><img class="ba-before" src="assets/photos/ba-dining-drywall-before-web.webp" alt="Before: dining room walls stained and patched" loading="lazy"><span class="ba-lbl l">Before</span><span class="ba-lbl r">After</span><input type="range" min="0" max="100" value="50" aria-label="Drag to compare before and after, dining room"><span class="ba-line"></span><span class="ba-knob"><svg viewBox="0 0 24 24"><path d="M8.5 6 3 12l5.5 6V6zm7 0v12L21 12l-5.5-6z"/></svg></span></div></div>
+          <div class="job-tile"><div class="ba-slider"><img src="assets/photos/ba-stairs-paint-after-web.webp" alt="After paint: the same railing painted white" loading="lazy"><img class="ba-before" src="assets/photos/ba-stairs-paint-before-web.webp" alt="Before paint: dark wood staircase railing" loading="lazy"><span class="ba-lbl l">Before paint</span><span class="ba-lbl r">After</span><input type="range" min="0" max="100" value="50" aria-label="Drag to compare before and after, staircase"><span class="ba-line"></span><span class="ba-knob"><svg viewBox="0 0 24 24"><path d="M8.5 6 3 12l5.5 6V6zm7 0v12L21 12l-5.5-6z"/></svg></span></div></div>
+          <div class="job-tile"><img src="assets/photos/ba-living-before.webp" alt="Living room walls torn up and patched" loading="lazy"><span class="ba-tag">Before</span></div>
+          <div class="job-tile"><img src="assets/photos/ba-living-after.webp" alt="Same living room with smooth white walls" loading="lazy"><span class="ba-tag">After</span></div>
+          <div class="job-tile project-media" data-video="assets/video/full-house-paint-split.mp4"><img src="assets/photos/full-house-paint-split-poster.jpg" alt="Room by room, before and after (video)" loading="lazy"><span class="ba-tag">Video</span></div>
           <div class="job-tile project-media" data-video="assets/video/full-house-paint-working.mp4"><img src="assets/photos/full-house-kitchen-builtins-web.webp" alt="Kitchen built-ins sprayed white (video)" loading="lazy"><span class="ba-tag">Video</span></div>
         </div>
       </article>
-      <article class="job-block" data-category="exterior">
-        <div class="job-head"><span>Exterior Painting · Iowa</span><h3>Primer to Chocolate Brown</h3><p>A full exterior color change: primer coat, then deep brown siding with crisp white trim on every side.</p></div>
-        <div class="job-media">
-          <div class="job-tile project-media" data-video="assets/video/milton-before-after.mp4"><img src="assets/photos/milton-before-after-poster-web.webp" alt="Primer to finished, side by side (video)" loading="lazy"><span class="ba-tag">Video</span></div>
-          <div class="job-tile project-media" data-video="assets/video/milton-working.mp4"><img src="assets/photos/milton-exterior-porch-web.webp" alt="Brown siding, white trim and porch (video)" loading="lazy"><span class="ba-tag">Video</span></div>
-          <div class="job-tile"><img src="assets/photos/milton-exterior-1-web.webp" alt="Finished brown exterior with white trim" loading="lazy"></div>
-        </div>
-      </article>
-      <article class="job-block" data-category="exterior">
-        <div class="job-head"><span>Exterior Painting · Omaha</span><h3>Going Dark &amp; Modern</h3><p>Tan siding and blue brick turned into a dark, modern exterior, including the deck railings. Tap the video for the before.</p></div>
-        <div class="job-media">
-          <div class="job-tile"><img src="assets/photos/lawyer-after-3.jpg" alt="Dark deck railings and boards after painting" loading="lazy"></div>
-          <div class="job-tile"><img src="assets/photos/lawyer-after-2.jpg" alt="Dark siding with deck pergola" loading="lazy"></div>
-          <div class="job-tile project-media" data-video="assets/video/lawyer-ladies.mp4"><img src="assets/photos/lawyer-ladies-poster.jpg" alt="Before, during and after (video)" loading="lazy"><span class="ba-tag">Video</span></div>
-        </div>
-      </article>
-      <article class="job-block" data-category="exterior">
-        <div class="job-head"><span>Exterior Painting · Bellevue</span><h3>Every Building on the Lot</h3><p>The house, the big garage and even the dog house, all painted fresh.</p></div>
-        <div class="job-media">
-          <div class="job-tile project-media" data-video="assets/video/tia-tita-main-house-hd.mp4"><img src="assets/photos/tia-tita-main-house-web.webp" alt="Full house exterior repaint (video)" loading="lazy"><span class="ba-tag">Video</span></div>
-          <div class="job-tile project-media" data-video="assets/video/tia-tita-garage-hd.mp4"><img src="assets/photos/tia-tita-garage-side-web.webp" alt="Detached garage, tan to white (video)" loading="lazy"><span class="ba-tag">Video</span></div>
-          <div class="job-tile project-media" data-video="assets/video/tia-tita-doghouse-hd.mp4"><img src="assets/photos/tia-tita-doghouse-web.webp" alt="Dog house painted to match (video)" loading="lazy"><span class="ba-tag">Video</span></div>
-        </div>
-      </article>
       <article class="job-block" data-category="interior">
-        <div class="job-head"><span>Cabinet Spraying · Omaha metro</span><h3>White Built-Ins Go Bold</h3><p>White built-ins sprayed a deep, smooth dark finish, with the room walls painted fresh.</p></div>
-        <div class="job-media">
-          <div class="job-tile"><img src="assets/photos/darkcab-before-web.webp" alt="White built-in cabinets before" loading="lazy"><span class="ba-tag">Before</span></div>
-          <div class="job-tile"><img src="assets/photos/darkcab-after-web.webp" alt="Built-ins sprayed a dark finish" loading="lazy"><span class="ba-tag">After</span></div>
+        <div class="job-head"><span>Cabinet Painting · Omaha metro</span><h4>White Built-Ins Go Dark</h4><p>These white built-ins got a smooth, dark finish, and the walls got fresh paint too.</p></div>
+        <div class="job-media odd-last">
+          <div class="job-tile"><img src="assets/photos/darkcab-before-web.webp" alt="White built-in shelves" loading="lazy"><span class="ba-tag">Before</span></div>
+          <div class="job-tile"><img src="assets/photos/darkcab-after-web.webp" alt="Same built-ins sprayed dark" loading="lazy"><span class="ba-tag">After</span></div>
           <div class="job-tile project-media" data-video="assets/video/dark-cabinets.mp4"><img src="assets/photos/dark-cabinets-poster.jpg" alt="Spraying the built-ins (video)" loading="lazy"><span class="ba-tag">Video</span></div>
         </div>
       </article>
-      <article class="job-block" data-category="exterior">
-        <div class="job-head"><span>Deck Staining · Omaha metro</span><h3>Two Levels of Fresh Stain</h3><p>Both levels, every railing and every stair, stained top to bottom.</p></div>
-        <div class="job-media">
-          <div class="job-tile"><img src="assets/photos/twostory-1.jpg" alt="Two-story deck with stained posts and railings" loading="lazy"></div>
-          <div class="job-tile"><img src="assets/photos/twostory-2.jpg" alt="Stained deck staircase" loading="lazy"></div>
-          <div class="job-tile"><img src="assets/photos/gallery3-deck-2-web.webp" alt="Upper deck boards and railing" loading="lazy"></div>
-          <div class="job-tile project-media" data-video="assets/video/two-story-deck.mp4"><img src="assets/photos/two-story-deck-poster.jpg" alt="Two-story deck walk-around (video)" loading="lazy"><span class="ba-tag">Video</span></div>
+      <article class="job-block" data-category="interior drywall">
+        <div class="job-head"><span>Drywall + Interior Painting · Omaha metro</span><h4>New Walls, Bright White</h4><p>We did the drywall room to room, smoothed it all out and painted it a clean, bright white. Floors were up next.</p></div>
+        <div class="job-media odd-first">
+          <div class="job-tile"><img src="assets/photos/new-white-walls-1.webp" alt="White room with a big window and ceiling fan" loading="lazy"></div>
+          <div class="job-tile"><img src="assets/photos/new-white-walls-2.webp" alt="Fresh white walls and ceiling" loading="lazy"></div>
+          <div class="job-tile"><img src="assets/photos/new-white-walls-3.webp" alt="White hallway corner" loading="lazy"></div>
         </div>
       </article>
-      <article class="job-block" data-category="exterior">
-        <div class="job-head"><span>Deck Staining · Omaha metro</span><h3>Red Deck, Every Step</h3><p>A rich red stain on the deck, railings and full staircase.</p></div>
+      <article class="job-block" data-category="interior">
+        <div class="job-head"><span>Door Painting · Elkhorn</span><h4>Old Doors, Good as New</h4><p>We sanded and caulked these old doors, then did primer and two coats.</p></div>
+        <div class="job-media">
+          <div class="job-tile"><img src="assets/photos/elkhorn-doors.webp" alt="Two bedroom doors painted white" loading="lazy"></div>
+          <div class="job-tile project-media" data-video="assets/video/elkhorn-doors.mp4"><img src="assets/photos/elkhorn-main-room.webp" alt="Sanding, priming and spraying the doors (video)" loading="lazy"><span class="ba-tag">Video</span></div>
+        </div>
+      </article>
+     </section>
+     <section class="job-group"><div class="group-head"><h3>Decks</h3><p>Stained or painted, rails and stairs included.</p></div>
+      <article class="job-block" data-category="deck">
+        <div class="job-head"><span>Deck Staining · Omaha metro</span><h4>Two Levels of Fresh Stain</h4><p>Both levels, every railing and every stair.</p></div>
+        <div class="job-media">
+          <div class="job-tile"><img src="assets/photos/twostory-1.jpg" alt="Two-story deck with stained posts and railings" loading="lazy"></div>
+          <div class="job-tile"><img src="assets/photos/twostory-2.jpg" alt="Stained deck stairs" loading="lazy"></div>
+          <div class="job-tile"><img src="assets/photos/gallery3-deck-2-web.webp" alt="Upper deck boards and railing" loading="lazy"></div>
+          <div class="job-tile project-media" data-video="assets/video/two-story-deck.mp4"><img src="assets/photos/two-story-deck-poster.jpg" alt="Walk around the two-story deck (video)" loading="lazy"><span class="ba-tag">Video</span></div>
+        </div>
+      </article>
+      <article class="job-block" data-category="deck">
+        <div class="job-head"><span>Deck Painting · Omaha metro</span><h4>Red Rails, Black Spindles</h4><p>Sometimes it only takes the railings. We painted these bright red, around the deck and down the stairs.</p></div>
+        <div class="job-media">
+          <div class="job-tile"><img src="assets/photos/red-railings-1.webp" alt="Bright red deck railing with black spindles, pond in the back" loading="lazy"></div>
+          <div class="job-tile"><img src="assets/photos/red-railings-2.webp" alt="Corner of the red railing" loading="lazy"></div>
+          <div class="job-tile"><img src="assets/photos/red-railings-4.webp" alt="Red railing down the stairs" loading="lazy"></div>
+          <div class="job-tile project-media" data-video="assets/video/red-railings.mp4"><img src="assets/photos/red-railings-5.webp" alt="Look along the red railings (video)" loading="lazy"><span class="ba-tag">Video</span></div>
+        </div>
+      </article>
+      <article class="job-block" data-category="deck">
+        <div class="job-head"><span>Deck Staining · Omaha metro</span><h4>Red Deck, Every Step</h4><p>Rich red stain on the deck, the railings and the whole staircase.</p></div>
         <div class="job-media">
           <div class="job-tile"><img src="assets/photos/reddeck-1-web.webp" alt="Red stained deck and railing" loading="lazy"></div>
           <div class="job-tile"><img src="assets/photos/reddeck-2-web.webp" alt="Red stained staircase" loading="lazy"></div>
           <div class="job-tile"><img src="assets/photos/reddeck-3-web.webp" alt="Red deck stairs from below" loading="lazy"></div>
-          <div class="job-tile project-media" data-video="assets/video/red-deck.mp4"><img src="assets/photos/red-deck-poster.jpg" alt="Red deck walk-around (video)" loading="lazy"><span class="ba-tag">Video</span></div>
+          <div class="job-tile project-media" data-video="assets/video/red-deck.mp4"><img src="assets/photos/red-deck-poster.jpg" alt="Walk around the red deck (video)" loading="lazy"><span class="ba-tag">Video</span></div>
         </div>
       </article>
-      <article class="job-block" data-category="exterior">
-        <div class="job-head"><span>Deck Staining · Omaha metro</span><h3>Faded Deck, Brought Back</h3><p>Sun-faded wood brought back with a rich brown stain.</p></div>
-        <div class="job-media">
+      <article class="job-block" data-category="deck">
+        <div class="job-head"><span>Deck Staining · Omaha metro</span><h4>Faded Deck, Brought Back</h4><p>Sun-faded wood brought back with a rich brown stain.</p></div>
+        <div class="job-media odd-first">
           <div class="job-tile"><img src="assets/photos/browndeck-1-web.webp" alt="Brown stained deck and railing" loading="lazy"></div>
-          <div class="job-tile"><img src="assets/photos/browndeck-2-web.webp" alt="Stained deck with lattice skirt" loading="lazy"></div>
-          <div class="job-tile project-media" data-video="assets/video/brown-deck.mp4"><img src="assets/photos/brown-deck-poster.jpg" alt="Brown deck walk-around (video)" loading="lazy"><span class="ba-tag">Video</span></div>
+          <div class="job-tile"><img src="assets/photos/browndeck-2-web.webp" alt="Stained deck and skirt" loading="lazy"></div>
+          <div class="job-tile project-media" data-video="assets/video/brown-deck.mp4"><img src="assets/photos/brown-deck-poster.jpg" alt="Walk around the brown deck (video)" loading="lazy"><span class="ba-tag">Video</span></div>
         </div>
       </article>
-      <article class="job-block" data-category="repair drywall">
-        <div class="job-head"><span>Drywall Repair · Nebraska</span><h3>Small Bathroom, Big Upgrade</h3><p>Even a small bathroom can feel brand new. We patched, taped and textured the walls and ceiling so it all blends in.</p></div>
-        <div class="job-media">
-          <div class="job-tile"><img src="assets/photos/blair-1-web.webp" alt="Bathroom ceiling and walls being finished" loading="lazy"><span class="ba-tag">In progress</span></div>
-          <div class="job-tile"><img src="assets/photos/blair-2-web.webp" alt="Bathroom drywall taped and textured" loading="lazy"><span class="ba-tag">In progress</span></div>
+     </section>
+     <section class="job-group"><div class="group-head"><h3>New Drywall &amp; Repairs</h3><p>What it looks like before the paint: seams taped, covered with mud and smoothed out.</p></div>
+      <article class="job-block" data-category="drywall">
+        <div class="job-head"><span>Drywall · Omaha metro</span><h4>Drywall Meets Wood Beams</h4><p>We did every room in this house, tight up against the beams, the brick and the slanted ceilings.</p></div>
+        <div class="job-media odd-first">
+          <div class="job-tile"><img src="assets/photos/wood-beams-2.webp" alt="New drywall between wood beams and a brick wall" loading="lazy"></div>
+          <div class="job-tile"><img src="assets/photos/wood-beams-1.webp" alt="Tall mudded walls under the beams" loading="lazy"></div>
+          <div class="job-tile"><img src="assets/photos/wood-beams-3.webp" alt="Mudded wall under a slanted ceiling" loading="lazy"></div>
+        </div>
+      </article>
+      <article class="job-block" data-category="drywall commercial">
+        <div class="job-head"><span>Business Drywall · Omaha metro</span><h4>Not Just Houses</h4><p>We did the drywall for this business, from the new rooms to this long hallway.</p></div>
+        <div class="job-media odd-first">
+          <div class="job-tile"><img src="assets/photos/business-drywall-1.webp" alt="Long business hallway with new drywall" loading="lazy"></div>
+          <div class="job-tile project-media" data-video="assets/video/business-drywall.mp4"><img src="assets/photos/business-drywall-2.webp" alt="Walk down the business hallway (video)" loading="lazy"><span class="ba-tag">Video</span></div>
+          <div class="job-tile"><img src="assets/photos/business-drywall-3.webp" alt="Smooth corner in one of the new rooms" loading="lazy"></div>
+        </div>
+      </article>
+      <article class="job-block" data-category="drywall commercial">
+        <div class="job-head"><span>Drywall · Downtown Omaha</span><h4>High-Rise, Floor by Floor</h4><p>Room after room and hallway after hallway in a downtown high-rise.</p></div>
+        <div class="job-media odd-first">
+          <div class="job-tile"><img src="assets/photos/downtown-hallway-1-web.webp" alt="Hallway with smooth new walls and a big window" loading="lazy"></div>
+          <div class="job-tile"><img src="assets/photos/downtown-room-2-web.webp" alt="Big room with city windows" loading="lazy"></div>
+          <div class="job-tile"><img src="assets/photos/downtown-hallway-3-web.webp" alt="Long hallway with taped and mudded walls" loading="lazy"></div>
         </div>
       </article>
       <article class="job-block" data-category="drywall">
-        <div class="job-head"><span>Drywall Finishing · Omaha metro</span><h3>Bare Garage to Finished</h3><p>Bare board to a smooth, finished wall. Same spot, same angle.</p></div>
+        <div class="job-head"><span>New House Drywall · Omaha metro</span><h4>Big Room and a Home Theater</h4><p>A new house with a big open great room and its own theater, taped and mudded.</p></div>
         <div class="job-media">
-          <div class="job-tile"><img src="assets/photos/garage-wall-before-web.webp" alt="Garage wall with bare drywall hung" loading="lazy"><span class="ba-tag">Before</span></div>
+          <div class="job-tile"><img src="assets/photos/new-construction-2-web.webp" alt="Great room in a new house, taped and mudded" loading="lazy"></div>
+          <div class="job-tile"><img src="assets/photos/job04-theater-1.jpg" alt="Home theater room, taped and mudded" loading="lazy"></div>
+        </div>
+      </article>
+      <article class="job-block" data-category="drywall">
+        <div class="job-head"><span>New House Drywall · Omaha metro</span><h4>New House, Room by Room</h4><p>Walls, ceilings and corners, all taped and mudded.</p></div>
+        <div class="job-media">
+          <div class="job-tile"><img src="assets/photos/new-build-1.webp" alt="Bedroom in a new house with mudded drywall" loading="lazy"></div>
+          <div class="job-tile"><img src="assets/photos/new-build-2.webp" alt="Big bedroom, seams taped and mudded" loading="lazy"></div>
+          <div class="job-tile"><img src="assets/photos/new-build-3.webp" alt="Open main room, walls and ceiling mudded" loading="lazy"></div>
+          <div class="job-tile"><img src="assets/photos/new-build-4.webp" alt="Room with a window and closet" loading="lazy"></div>
+        </div>
+      </article>
+      <article class="job-block" data-category="drywall">
+        <div class="job-head"><span>New House Drywall · Omaha metro</span><h4>Tall Windows, Tall Walls</h4><p>High ceilings and an open upstairs. Lots of corners, all done clean.</p></div>
+        <div class="job-media odd-first">
+          <div class="job-tile"><img src="assets/photos/loft-1-web.webp" alt="Tall black-framed windows in a new room" loading="lazy"></div>
+          <div class="job-tile"><img src="assets/photos/loft-2-web.webp" alt="Two-story wall in a new house" loading="lazy"></div>
+          <div class="job-tile project-media" data-video="assets/video/vaulted-loft.mp4"><img src="assets/photos/vaulted-loft-poster.jpg" alt="Walk through the tall room (video)" loading="lazy"><span class="ba-tag">Video</span></div>
+        </div>
+      </article>
+      <article class="job-block" data-category="drywall">
+        <div class="job-head"><span>Garage Drywall · Omaha metro</span><h4>Garage Wall, Before and After</h4><p>Bare drywall to taped and mudded. Same spot, same angle.</p></div>
+        <div class="job-media">
+          <div class="job-tile"><img src="assets/photos/garage-wall-before-web.webp" alt="Garage wall with bare drywall" loading="lazy"><span class="ba-tag">Before</span></div>
           <div class="job-tile"><img src="assets/photos/garage-wall-after-web.webp" alt="Same garage wall taped and mudded" loading="lazy"><span class="ba-tag">After</span></div>
         </div>
       </article>
-      <article class="job-block" data-category="drywall">
-        <div class="job-head"><span>Drywall Finishing · Omaha metro</span><h3>Basement, Board to Done</h3><p>A full basement taken from hung board to taped, mudded and paint-ready.</p></div>
+      <article class="job-block" data-category="repair drywall">
+        <div class="job-head"><span>Drywall Repair · Omaha</span><h4>One Smooth Hallway Ceiling</h4><p>The old patch in this ceiling had open seams. Now it’s one ceiling with one texture, and the walls are smooth too.</p></div>
         <div class="job-media">
-          <div class="job-tile"><img src="assets/photos/basement-blue-before-web.webp" alt="Blue moisture-resistant board hung, seams open" loading="lazy"><span class="ba-tag">Before</span></div>
-          <div class="job-tile"><img src="assets/photos/basement-blue-after-web.webp" alt="Same blue-board room taped and mudded" loading="lazy"><span class="ba-tag">After</span></div>
-          <div class="job-tile"><img src="assets/photos/basement-room-before-web.webp" alt="Narrow basement room with bare drywall" loading="lazy"><span class="ba-tag">Before</span></div>
-          <div class="job-tile"><img src="assets/photos/basement-room-after-web.webp" alt="Same room taped, mudded and finished" loading="lazy"><span class="ba-tag">After</span></div>
-          <div class="job-tile project-media" data-video="assets/video/basement-drywall-hd.mp4"><img src="assets/photos/basement-drywall-hd-poster.jpg" alt="Basement, hung to finished (video)" loading="lazy"><span class="ba-tag">Video</span></div>
+          <div class="job-tile"><img src="assets/photos/ba-hall-ceiling-before.webp" alt="Hallway ceiling with an old patch and open seams" loading="lazy"><span class="ba-tag">Before</span></div>
+          <div class="job-tile"><img src="assets/photos/ba-hall-ceiling-after.webp" alt="Same hallway with one textured ceiling and smooth walls" loading="lazy"><span class="ba-tag">After</span></div>
         </div>
       </article>
-      <article class="job-block" data-category="drywall">
-        <div class="job-head"><span>Drywall Finishing · Omaha</span><h3>High-Rise, Floor by Floor</h3><p>Taping and finishing on a downtown high-rise, room after room and hallway after hallway.</p></div>
+      <article class="job-block" data-category="repair drywall">
+        <div class="job-head"><span>Drywall Repair · Nebraska</span><h4>Small Bathroom</h4><p>We patched, taped and textured the walls and ceiling so it all blends in.</p></div>
         <div class="job-media">
-          <div class="job-tile"><img src="assets/photos/downtown-hallway-1-web.webp" alt="Taped hallway with window at the end" loading="lazy"></div>
-          <div class="job-tile"><img src="assets/photos/downtown-room-1-web.webp" alt="Angled ceiling and column, taped" loading="lazy"></div>
-          <div class="job-tile"><img src="assets/photos/downtown-room-2-web.webp" alt="Room with city-view windows" loading="lazy"></div>
-          <div class="job-tile"><img src="assets/photos/downtown-hallway-3-web.webp" alt="Long taped corridor" loading="lazy"></div>
+          <div class="job-tile"><img src="assets/photos/blair-1-web.webp" alt="Bathroom ceiling and walls being patched" loading="lazy"><span class="ba-tag">In progress</span></div>
+          <div class="job-tile"><img src="assets/photos/blair-2-web.webp" alt="Bathroom drywall taped and mudded" loading="lazy"><span class="ba-tag">In progress</span></div>
         </div>
       </article>
-      <article class="job-block" data-category="drywall">
-        <div class="job-head"><span>New Construction · Omaha metro</span><h3>Coffered Ceilings &amp; a Theater</h3><p>A new-build great room with coffered ceilings, plus a home theater, all finished smooth.</p></div>
-        <div class="job-media">
-          <div class="job-tile"><img src="assets/photos/new-construction-2-web.webp" alt="Coffered ceiling great room, taped" loading="lazy"></div>
-          <div class="job-tile"><img src="assets/photos/job04-theater-1.jpg" alt="Home theater room, taped and finished" loading="lazy"></div>
-        </div>
-      </article>
-      <article class="job-block" data-category="drywall">
-        <div class="job-head"><span>New Construction · Omaha metro</span><h3>New Build, Room by Room</h3><p>Bedroom by bedroom, seams taped and corners crisp, ready for paint.</p></div>
-        <div class="job-media">
-          <div class="job-tile"><img src="assets/photos/newbuild-1.jpg" alt="New build bedroom, drywall finished" loading="lazy"></div>
-          <div class="job-tile"><img src="assets/photos/newbuild-2.jpg" alt="Bedroom with window, drywall finished" loading="lazy"></div>
-        </div>
-      </article>
-      <article class="job-block" data-category="drywall">
-        <div class="job-head"><span>New Construction · Omaha metro</span><h3>Big Windows, Vaulted Ceilings</h3><p>Tall windows, a vaulted ceiling and a loft. Lots of angles, all finished clean.</p></div>
-        <div class="job-media">
-          <div class="job-tile"><img src="assets/photos/loft-1-web.webp" alt="Tall black-framed windows in a vaulted room" loading="lazy"></div>
-          <div class="job-tile"><img src="assets/photos/loft-2-web.webp" alt="Two-story wall with scaffold" loading="lazy"></div>
-          <div class="job-tile project-media" data-video="assets/video/vaulted-loft.mp4"><img src="assets/photos/vaulted-loft-poster.jpg" alt="Vaulted loft walk-through (video)" loading="lazy"><span class="ba-tag">Video</span></div>
-        </div>
-      </article>
+     </section>
     </div>
   </div>
 </section>
@@ -644,6 +816,7 @@ document.querySelectorAll('.gallery-filter').forEach(button=>{
     document.querySelectorAll('.job-block').forEach(job=>{
       job.hidden = filter !== 'all' && !job.dataset.category.split(' ').includes(filter);
     });
+    document.querySelectorAll('.job-group').forEach(g=>{ g.hidden = !g.querySelector('.job-block:not([hidden])'); });
   });
 });
 </script>
