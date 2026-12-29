@@ -101,3 +101,52 @@
 @media(max-width:600px){.promise-grid.five{gap:10px}.promise-grid.five>div{padding:14px 16px}.promise-intro{margin-bottom:26px}}
 .gallery-grid figure figcaption{z-index:2}
 @media(max-width:560px){.compare .ba-slider{aspect-ratio:5/4}}
+
+/* Short estimate form (12/29/26) */
+.contact{align-items:start}
+.contact>div:first-child p{margin:0 0 4px}
+.estimate-form .service-selector{grid-template-columns:1fr 1fr;gap:4px 16px;padding:14px 18px;margin:0;min-width:0}
+.service-selector legend{font-size:13px;font-weight:700;padding:0 6px;margin-left:-6px}
+.service-selector label{min-height:40px;font-size:14px;font-weight:600;cursor:pointer}
+.service-selector input{min-height:0;width:20px!important;height:20px;flex:none;accent-color:#1b2b3c}
+.contact-links{flex-direction:row;flex-wrap:wrap}
+.contact-links a{font-size:14px;min-height:44px}
+@media(max-width:900px){
+  #contact{display:flex;flex-direction:column;gap:0;padding-top:26px}
+  #contact>div:first-child{display:contents}
+  #contact>div:first-child .eyebrow,#contact>div:first-child>p{display:none}
+  #contact h2{margin:0 0 14px;font-size:30px}
+  #contact form{order:2}
+  #contact .contact-links{order:3;margin-top:22px}
+  #contact .estimate-form{grid-template-columns:1.45fr 1fr;gap:14px 12px}
+}
+
+/* Gallery: 2 photos per job on phones, one row on computers, tap to see big */
+.job-tile.opens{cursor:pointer}
+.job-tile.opens:focus-visible,.job-more:focus-visible,.viewer button:focus-visible{outline:3px solid #c6a563;outline-offset:3px}
+.job-more{margin-top:14px;background:#fff;border:1.5px solid #1b2b3c;color:#1b2b3c;border-radius:3px;padding:12px 18px;min-height:44px;font:700 14px Montserrat,Arial,sans-serif;cursor:pointer}
+.job-more:hover{background:#1b2b3c;color:#fff}
+@media(min-width:601px){.job-block:not(.many) .job-more{display:none}.many .job-tile:nth-child(n+5){display:none}}
+@media(max-width:600px){
+  .short .job-tile:nth-child(n+3){display:none}
+  .short .job-media .job-tile:first-child{grid-column:auto!important;aspect-ratio:4/5!important}
+}
+.viewer{position:fixed;inset:0;z-index:400;display:none;flex-direction:column;background:rgba(9,14,19,.96);touch-action:pan-y pinch-zoom}
+.viewer.open{display:flex}
+.viewer-stage{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;padding:64px 76px 8px}
+.viewer-stage img,.viewer-stage video{max-width:100%;max-height:100%;object-fit:contain;border-radius:4px;user-select:none}
+.viewer-text{margin:0;padding:8px 20px 22px;color:#fff;text-align:center;font-size:15px;line-height:1.5}
+.viewer-text b{display:block}.viewer-text span{color:#d5dbe1;font-size:14px}
+.viewer button{position:absolute;width:48px;height:48px;border-radius:50%;border:1px solid rgba(255,255,255,.6);background:rgba(14,24,33,.75);color:#fff;font-size:28px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0}
+.viewer button[hidden]{display:none}
+.viewer button svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.viewer-close{top:10px;right:14px}.viewer-prev{left:14px;top:50%;margin-top:-24px}.viewer-next{right:14px;top:50%;margin-top:-24px}
+@media(max-width:600px){.viewer-stage{padding:66px 6px 4px}.viewer-prev,.viewer-next{top:auto!important;bottom:18px;margin:0!important}.viewer-text{padding:10px 72px 24px;min-height:84px}}
+.job-big{position:absolute;right:8px;bottom:8px;z-index:4;width:44px;height:44px;border:0;border-radius:50%;background:rgba(14,24,33,.82);color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0}
+.job-big svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round}
+.job-big:focus-visible{outline:3px solid #c6a563;outline-offset:2px}
+.site-header .nav-cta,.site-header .mobile-est,.site-header .btn{text-transform:none!important;letter-spacing:0!important}
+#contact .estimate-form>.wide{grid-column:1/-1}
+#contact{scroll-margin-top:100px}
+@media(max-width:900px){#contact{scroll-margin-top:96px}}
+@media(max-width:360px){#contact .service-selector{padding:12px 10px;gap:4px 8px}}
