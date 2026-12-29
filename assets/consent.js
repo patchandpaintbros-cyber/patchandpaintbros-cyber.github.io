@@ -48,7 +48,7 @@
     if (document.getElementById('cookie-box')) return;
     var box = document.createElement('section');
     box.id = 'cookie-box'; box.setAttribute('aria-label', 'Cookie choice');
-    box.innerHTML = '<p>Can we use cookies to see how people find our site and to show our ads on Facebook and Instagram? The site works the same either way. <a href="/privacy.html#cookies">Privacy Policy</a></p>' +
+    box.innerHTML = '<p>OK to use cookies to see how people find us and to show our ads on Facebook and Instagram? <a href="/privacy.html#cookies">Privacy Policy</a></p>' +
       '<div><button type="button" data-c="no">No thanks</button><button type="button" data-c="yes">Accept</button></div>';
     box.addEventListener('click', function (e) { var c = e.target.getAttribute('data-c'); if (c) choose(c, box, back); });
     document.body.insertBefore(box, document.body.firstChild);
@@ -60,7 +60,8 @@
     '#cookie-box button{flex:1;min-height:44px;background:#1E2D3D;color:#fff;border:0;border-radius:4px;font:700 14px Montserrat,Arial,sans-serif;cursor:pointer}' +
     '#cookie-box button:focus-visible,.cookie-link:focus-visible{outline:3px solid #B89B5E;outline-offset:2px}' +
     '.cookie-link{min-height:24px;background:none;border:0;padding:0;font:inherit;color:#9FAAB2;cursor:pointer}.cookie-link:hover{color:#DCC48E}' +
-    '@media(max-width:600px){#cookie-box{left:10px;right:10px;bottom:calc(74px + env(safe-area-inset-bottom));max-width:none;padding:12px}}';
+    '@media(min-width:901px){#cookie-box{right:auto;left:16px;max-width:630px;display:flex;align-items:center;gap:18px;padding:12px 16px}#cookie-box p{margin:0}#cookie-box div{flex:none}#cookie-box button{padding:0 16px;white-space:nowrap}}' +
+    '@media(max-width:600px){#cookie-box{left:10px;right:10px;bottom:calc(74px + env(safe-area-inset-bottom));max-width:none;padding:12px;font-size:13px}#cookie-box p{margin:0 0 8px}}';
   document.head.appendChild(css);
   var choice = get();
   if (choice === 'yes') load();
